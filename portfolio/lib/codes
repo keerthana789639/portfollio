@@ -1,0 +1,2101 @@
+// import 'package:flutter/material.dart';
+
+// void main() {
+//   runApp(const MyApp());
+// }
+
+// class MyApp extends StatelessWidget {
+//   const MyApp({super.key});
+
+//   // This widget is the root of your application.
+//   @override
+//   Widget build(BuildContext context) {
+//     return MaterialApp(
+//       title: 'Flutter Demo',
+//       theme: ThemeData(
+//         // This is the theme of your application.
+//         //
+//         // TRY THIS: Try running your application with "flutter run". You'll see
+//         // the application has a purple toolbar. Then, without quitting the app,
+//         // try changing the seedColor in the colorScheme below to Colors.green
+//         // and then invoke "hot reload" (save your changes or press the "hot
+//         // reload" button in a Flutter-supported IDE, or press "r" if you used
+//         // the command line to start the app).
+//         //
+//         // Notice that the counter didn't reset back to zero; the application
+//         // state is not lost during the reload. To reset the state, use hot
+//         // restart instead.
+//         //
+//         // This works for code too, not just values: Most code changes can be
+//         // tested with just a hot reload.
+//         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+//       ),
+//       home: const MyHomePage(title: 'Flutter Demo Home Page'),
+//     );
+//   }
+// }
+
+// class MyHomePage extends StatefulWidget {
+//   const MyHomePage({super.key, required this.title});
+
+//   // This widget is the home page of your application. It is stateful, meaning
+//   // that it has a State object (defined below) that contains fields that affect
+//   // how it looks.
+
+//   // This class is the configuration for the state. It holds the values (in this
+//   // case the title) provided by the parent (in this case the App widget) and
+//   // used by the build method of the State. Fields in a Widget subclass are
+//   // always marked "final".
+
+//   final String title;
+
+//   @override
+//   State<MyHomePage> createState() => _MyHomePageState();
+// }
+
+// class _MyHomePageState extends State<MyHomePage> {
+//   int _counter = 0;
+
+//   void _incrementCounter() {
+//     setState(() {
+//       // This call to setState tells the Flutter framework that something has
+//       // changed in this State, which causes it to rerun the build method below
+//       // so that the display can reflect the updated values. If we changed
+//       // _counter without calling setState(), then the build method would not be
+//       // called again, and so nothing would appear to happen.
+//       _counter++;
+//     });
+//   }
+
+//   @override
+//   Widget build(BuildContext context) {
+//     // This method is rerun every time setState is called, for instance as done
+//     // by the _incrementCounter method above.
+//     //
+//     // The Flutter framework has been optimized to make rerunning build methods
+//     // fast, so that you can just rebuild anything that needs updating rather
+//     // than having to individually change instances of widgets.
+//     return Scaffold(
+//       appBar: AppBar(
+//         // TRY THIS: Try changing the color here to a specific color (to
+//         // Colors.amber, perhaps?) and trigger a hot reload to see the AppBar
+//         // change color while the other colors stay the same.
+//         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
+//         // Here we take the value from the MyHomePage object that was created by
+//         // the App.build method, and use it to set our appbar title.
+//         title: Text(widget.title),
+//       ),
+//       body: Center(
+//         // Center is a layout widget. It takes a single child and positions it
+//         // in the middle of the parent.
+//         child: Column(
+//           // Column is also a layout widget. It takes a list of children and
+//           // arranges them vertically. By default, it sizes itself to fit its
+//           // children horizontally, and tries to be as tall as its parent.
+//           //
+//           // Column has various properties to control how it sizes itself and
+//           // how it positions its children. Here we use mainAxisAlignment to
+//           // center the children vertically; the main axis here is the vertical
+//           // axis because Columns are vertical (the cross axis would be
+//           // horizontal).
+//           //
+//           // TRY THIS: Invoke "debug painting" (choose the "Toggle Debug Paint"
+//           // action in the IDE, or press "p" in the console), to see the
+//           // wireframe for each widget.
+//           mainAxisAlignment: MainAxisAlignment.center,
+//           children: <Widget>[
+//             const Text('You have pushed the button this many times:'),
+//             Text(
+//               '$_counter',
+//               style: Theme.of(context).textTheme.headlineMedium,
+//             ),
+//           ],
+//         ),
+//       ),
+//       floatingActionButton: FloatingActionButton(
+//         onPressed: _incrementCounter,
+//         tooltip: 'Increment',
+//         child: const Icon(Icons.add),
+//       ), // This trailing comma makes auto-formatting nicer for build methods.
+//     );
+//   }
+// }
+
+////portfolio 11111
+// lib/main.dart
+// import 'package:flutter/material.dart';
+
+// void main() {
+//   runApp(const PortfolioApp());
+// }
+
+// class PortfolioApp extends StatelessWidget {
+//   const PortfolioApp({super.key});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return MaterialApp(
+//       title: 'Shameem Rifai | Portfolio',
+//       debugShowCheckedModeBanner: false,
+//       theme: ThemeData(
+//         useMaterial3: true,
+//         scaffoldBackgroundColor: const Color(0xFF0F172A), // dark navy
+//         textTheme: const TextTheme(
+//           bodyMedium: TextStyle(fontFamily: 'Roboto'),
+//         ),
+//       ),
+//       home: const PortfolioHome(),
+//     );
+//   }
+// }
+
+// class PortfolioHome extends StatelessWidget {
+//   const PortfolioHome({super.key});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Scaffold(
+//       appBar: AppBar(
+//         backgroundColor: Colors.transparent,
+//         surfaceTintColor: Colors.transparent,
+//         elevation: 0,
+//         title: const Text(
+//           'Shameem Rifai',
+//           style: TextStyle(
+//             fontWeight: FontWeight.w600,
+//             color: Colors.white,
+//           ),
+//         ),
+//         actions: const [
+//           _NavItem(label: 'Home'),
+//           _NavItem(label: 'About'),
+//           _NavItem(label: 'Skills'),
+//           _NavItem(label: 'Projects'),
+//           _NavItem(label: 'Contact'),
+//           SizedBox(width: 16),
+//         ],
+//       ),
+//       body: Center(
+//         child: ConstrainedBox(
+//           constraints: const BoxConstraints(maxWidth: 1100),
+//           child: const SingleChildScrollView(
+//             padding: EdgeInsets.symmetric(horizontal: 16, vertical: 24),
+//             child: Column(
+//               crossAxisAlignment: CrossAxisAlignment.stretch,
+//               children: [
+//                 _HeroSection(),
+//                 SizedBox(height: 40),
+//                 _AboutSection(),
+//                 SizedBox(height: 40),
+//                 _SkillsSection(),
+//                 SizedBox(height: 40),
+//                 _ProjectsSection(),
+//                 SizedBox(height: 40),
+//                 _ContactSection(),
+//                 SizedBox(height: 32),
+//                 _Footer(),
+//               ],
+//             ),
+//           ),
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// class _NavItem extends StatelessWidget {
+//   final String label;
+
+//   const _NavItem({required this.label});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Padding(
+//       padding: const EdgeInsets.symmetric(horizontal: 8),
+//       child: Text(
+//         label,
+//         style: const TextStyle(
+//           color: Colors.white70,
+//           fontSize: 14,
+//           fontWeight: FontWeight.w500,
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// class _HeroSection extends StatelessWidget {
+//   const _HeroSection();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final isMobile = MediaQuery.sizeOf(context).width < 700;
+
+//     return Flex(
+//       direction: isMobile ? Axis.vertical : Axis.horizontal,
+//       mainAxisAlignment: MainAxisAlignment.spaceBetween,
+//       crossAxisAlignment:
+//           isMobile ? CrossAxisAlignment.start : CrossAxisAlignment.center,
+//       children: [
+//         Expanded(
+//           flex: isMobile ? 0 : 2,
+//           child: Column(
+//             crossAxisAlignment: CrossAxisAlignment.start,
+//             children: [
+//               const Text(
+//                 "👋 Hey, I'm",
+//                 style: TextStyle(
+//                   color: Colors.white70,
+//                   fontSize: 16,
+//                 ),
+//               ),
+//               const SizedBox(height: 4),
+//               const Text(
+//                 'Shameem Rifai',
+//                 style: TextStyle(
+//                   color: Colors.white,
+//                   fontSize: 36,
+//                   fontWeight: FontWeight.bold,
+//                   letterSpacing: 0.5,
+//                 ),
+//               ),
+//               const SizedBox(height: 8),
+//               const Text(
+//                 'Flutter Developer · UI/UX Enthusiast',
+//                 style: TextStyle(
+//                   color: Colors.white70,
+//                   fontSize: 18,
+//                 ),
+//               ),
+//               const SizedBox(height: 16),
+//               const Text(
+//                 "I build smooth, responsive mobile & web experiences with Flutter, "
+//                 "focusing on clean UI and pixel-perfect details.",
+//                 style: TextStyle(
+//                   color: Colors.white60,
+//                   fontSize: 14,
+//                   height: 1.5,
+//                 ),
+//               ),
+//               const SizedBox(height: 24),
+//               Wrap(
+//                 spacing: 12,
+//                 runSpacing: 12,
+//                 children: [
+//                   FilledButton(
+//                     style: FilledButton.styleFrom(
+//                       padding: const EdgeInsets.symmetric(
+//                         horizontal: 24,
+//                         vertical: 14,
+//                       ),
+//                       shape: RoundedRectangleBorder(
+//                         borderRadius: BorderRadius.circular(999),
+//                       ),
+//                     ),
+//                     onPressed: () {
+//                       // TODO: add navigation to contact section or open email
+//                     },
+//                     child: const Text(
+//                       'Hire Me',
+//                       style: TextStyle(fontSize: 14),
+//                     ),
+//                   ),
+//                   OutlinedButton(
+//                     style: OutlinedButton.styleFrom(
+//                       side: const BorderSide(color: Colors.white24),
+//                       padding: const EdgeInsets.symmetric(
+//                         horizontal: 24,
+//                         vertical: 14,
+//                       ),
+//                       shape: RoundedRectangleBorder(
+//                         borderRadius: BorderRadius.circular(999),
+//                       ),
+//                     ),
+//                     onPressed: () {
+//                       // TODO: link to your GitHub or resume
+//                     },
+//                     child: const Text(
+//                       'View Resume',
+//                       style: TextStyle(
+//                         color: Colors.white70,
+//                         fontSize: 14,
+//                       ),
+//                     ),
+//                   ),
+//                 ],
+//               ),
+//             ],
+//           ),
+//         ),
+//         const SizedBox(width: 24, height: 24),
+//         Expanded(
+//           flex: isMobile ? 0 : 1,
+//           child: Align(
+//             alignment: isMobile ? Alignment.centerLeft : Alignment.centerRight,
+//             child: _GlassCard(
+//               padding: const EdgeInsets.all(20),
+//               child: Column(
+//                 mainAxisSize: MainAxisSize.min,
+//                 children: const [
+//                   CircleAvatar(
+//                     radius: 38,
+//                     backgroundColor: Colors.white10,
+//                     child: Icon(
+//                       Icons.flutter_dash,
+//                       color: Colors.white,
+//                       size: 40,
+//                     ),
+//                   ),
+//                   SizedBox(height: 16),
+//                   Text(
+//                     '2+ Months',
+//                     style: TextStyle(
+//                       color: Colors.white,
+//                       fontWeight: FontWeight.w600,
+//                       fontSize: 16,
+//                     ),
+//                   ),
+//                   SizedBox(height: 4),
+//                   Text(
+//                     'Hands-on Flutter practice and UI experiments',
+//                     textAlign: TextAlign.center,
+//                     style: TextStyle(
+//                       color: Colors.white60,
+//                       fontSize: 12,
+//                       height: 1.4,
+//                     ),
+//                   ),
+//                 ],
+//               ),
+//             ),
+//           ),
+//         ),
+//       ],
+//     );
+//   }
+// }
+
+// class _AboutSection extends StatelessWidget {
+//   const _AboutSection();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Column(
+//       crossAxisAlignment: CrossAxisAlignment.start,
+//       children: const [
+//         _SectionTitle('About'),
+//         SizedBox(height: 12),
+//         _GlassCard(
+//           padding: EdgeInsets.all(20),
+//           child: Text(
+//             "I'm a Flutter developer and UI/UX enthusiast who enjoys turning ideas "
+//             "into clean, interactive interfaces. I focus on building responsive "
+//             "layouts, smooth animations, and simple flows that feel natural to users.\n\n"
+//             "Recently, I've been practicing by building real-world style apps like "
+//             "bus tracking, e-commerce layouts, and other concept UIs. My goal is "
+//             "to keep sharpening both my Flutter skills and my eye for design.",
+//             style: TextStyle(
+//               color: Colors.white70,
+//               fontSize: 14,
+//               height: 1.6,
+//             ),
+//           ),
+//         ),
+//       ],
+//     );
+//   }
+// }
+
+// class _SkillsSection extends StatelessWidget {
+//   const _SkillsSection();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final core = [
+//       'Flutter',
+//       'Dart',
+//       'State Management (Provider / setState)',
+//       'REST APIs',
+//       'Firebase (basic)',
+//     ];
+
+//     final uiux = [
+//       'UI Design',
+//       'Wireframing',
+//       'Prototyping',
+//       'Responsive Layouts',
+//       'Design Systems',
+//     ];
+
+//     final tools = [
+//       'VS Code / Android Studio',
+//       'Git & GitHub',
+//       'Figma (basic)',
+//       'Flutter Web',
+//     ];
+
+//     return Column(
+//       crossAxisAlignment: CrossAxisAlignment.start,
+//       children: [
+//         const _SectionTitle('Skills'),
+//         const SizedBox(height: 12),
+//         LayoutBuilder(
+//           builder: (context, constraints) {
+//             final isMobile = constraints.maxWidth < 700;
+//             return Flex(
+//               direction: isMobile ? Axis.vertical : Axis.horizontal,
+//               crossAxisAlignment: CrossAxisAlignment.start,
+//               children: [
+//                 Expanded(
+//                   child: _SkillCard(
+//                     title: 'Flutter Development',
+//                     icon: Icons.phone_iphone,
+//                     chips: core,
+//                   ),
+//                 ),
+//                 SizedBox(width: isMobile ? 0 : 16, height: isMobile ? 16 : 0),
+//                 Expanded(
+//                   child: _SkillCard(
+//                     title: 'UI / UX',
+//                     icon: Icons.design_services_outlined,
+//                     chips: uiux,
+//                   ),
+//                 ),
+//                 SizedBox(width: isMobile ? 0 : 16, height: isMobile ? 16 : 0),
+//                 Expanded(
+//                   child: _SkillCard(
+//                     title: 'Tools',
+//                     icon: Icons.build_outlined,
+//                     chips: tools,
+//                   ),
+//                 ),
+//               ],
+//             );
+//           },
+//         ),
+//       ],
+//     );
+//   }
+// }
+
+// class _SkillCard extends StatelessWidget {
+//   final String title;
+//   final IconData icon;
+//   final List<String> chips;
+
+//   const _SkillCard({
+//     required this.title,
+//     required this.icon,
+//     required this.chips,
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return _GlassCard(
+//       padding: const EdgeInsets.all(20),
+//       child: Column(
+//         crossAxisAlignment: CrossAxisAlignment.start,
+//         children: [
+//           Row(
+//             children: [
+//               Icon(icon, color: Colors.white70),
+//               const SizedBox(width: 8),
+//               Text(
+//                 title,
+//                 style: const TextStyle(
+//                   color: Colors.white,
+//                   fontWeight: FontWeight.w600,
+//                   fontSize: 15,
+//                 ),
+//               ),
+//             ],
+//           ),
+//           const SizedBox(height: 12),
+//           Wrap(
+//             spacing: 8,
+//             runSpacing: 8,
+//             children: [
+//               for (final chip in chips)
+//                 Chip(
+//                   label: Text(
+//                     chip,
+//                     style: const TextStyle(
+//                       fontSize: 11,
+//                       color: Colors.white,
+//                     ),
+//                   ),
+//                   backgroundColor: Colors.white10,
+//                   side: BorderSide.none,
+//                   padding:
+//                       const EdgeInsets.symmetric(horizontal: 8, vertical: 0),
+//                 ),
+//             ],
+//           ),
+//         ],
+//       ),
+//     );
+//   }
+// }
+
+// class _ProjectsSection extends StatelessWidget {
+//   const _ProjectsSection();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     // TODO: Replace with your real projects and details
+//     final projects = [
+//       Project(
+//         title: 'Bus Tracking UI (Concept)',
+//         description:
+//             'A Flutter-based UI for tracking government buses in real time, '
+//             'focusing on clean layout, route cards, and map integration concepts.',
+//         technologies: ['Flutter', 'Dart', 'Maps UI', 'Responsive Layout'],
+//         role: 'UI & Interaction Design',
+//       ),
+//       Project(
+//         title: 'E-Commerce App UI',
+//         description:
+//             'A modern product listing and detail screen with clean product cards, '
+//             'filters, and a minimal checkout flow focused on usability.',
+//         technologies: ['Flutter', 'State Management', 'UI Design'],
+//         role: 'Flutter Development & UI',
+//       ),
+//       Project(
+//         title: 'Personal Productivity / Notes Concept',
+//         description:
+//             'A simple notes / productivity app concept with task lists, categories, '
+//             'and a calm color palette built for daily use.',
+//         technologies: ['Flutter', 'Layouts', 'Animations (basic)'],
+//         role: 'UI/UX & Implementation',
+//       ),
+//     ];
+
+//     return Column(
+//       crossAxisAlignment: CrossAxisAlignment.start,
+//       children: [
+//         const _SectionTitle('Projects'),
+//         const SizedBox(height: 12),
+//         LayoutBuilder(
+//           builder: (context, constraints) {
+//             final isMobile = constraints.maxWidth < 800;
+//             return Wrap(
+//               spacing: 16,
+//               runSpacing: 16,
+//               children: [
+//                 for (final p in projects)
+//                   SizedBox(
+//                     width: isMobile
+//                         ? double.infinity
+//                         : (constraints.maxWidth - 32) / 3,
+//                     child: _ProjectCard(project: p),
+//                   ),
+//               ],
+//             );
+//           },
+//         ),
+//       ],
+//     );
+//   }
+// }
+
+// class Project {
+//   final String title;
+//   final String description;
+//   final List<String> technologies;
+//   final String role;
+
+//   Project({
+//     required this.title,
+//     required this.description,
+//     required this.technologies,
+//     required this.role,
+//   });
+// }
+
+// class _ProjectCard extends StatelessWidget {
+//   final Project project;
+
+//   const _ProjectCard({required this.project});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return _GlassCard(
+//       padding: const EdgeInsets.all(20),
+//       child: Column(
+//         crossAxisAlignment: CrossAxisAlignment.start,
+//         children: [
+//           Text(
+//             project.title,
+//             style: const TextStyle(
+//               color: Colors.white,
+//               fontWeight: FontWeight.w600,
+//               fontSize: 15,
+//             ),
+//           ),
+//           const SizedBox(height: 8),
+//           Text(
+//             project.role,
+//             style: const TextStyle(
+//               color: Colors.white54,
+//               fontSize: 12,
+//             ),
+//           ),
+//           const SizedBox(height: 12),
+//           Text(
+//             project.description,
+//             style: const TextStyle(
+//               color: Colors.white70,
+//               fontSize: 13,
+//               height: 1.5,
+//             ),
+//           ),
+//           const SizedBox(height: 12),
+//           Wrap(
+//             spacing: 8,
+//             runSpacing: 8,
+//             children: [
+//               for (final tech in project.technologies)
+//                 Chip(
+//                   label: Text(
+//                     tech,
+//                     style: const TextStyle(
+//                       fontSize: 11,
+//                       color: Colors.white,
+//                     ),
+//                   ),
+//                   backgroundColor: Colors.white10,
+//                   side: BorderSide.none,
+//                   padding:
+//                       const EdgeInsets.symmetric(horizontal: 8, vertical: 0),
+//                 ),
+//             ],
+//           ),
+//         ],
+//       ),
+//     );
+//   }
+// }
+
+// class _ContactSection extends StatelessWidget {
+//   const _ContactSection();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     // TODO: Replace email, GitHub, LinkedIn with your real links
+//     return Column(
+//       crossAxisAlignment: CrossAxisAlignment.start,
+//       children: [
+//         const _SectionTitle('Contact'),
+//         const SizedBox(height: 12),
+//         const _GlassCard(
+//           padding: EdgeInsets.all(20),
+//           child: Column(
+//             crossAxisAlignment: CrossAxisAlignment.start,
+//             children: [
+//               Text(
+//                 "Let’s work together ✉️",
+//                 style: TextStyle(
+//                   color: Colors.white,
+//                   fontSize: 15,
+//                   fontWeight: FontWeight.w600,
+//                 ),
+//               ),
+//               SizedBox(height: 8),
+//               Text(
+//                 "I’m open to internship opportunities, freelance work, and "
+//                 "collaborations where I can grow as a Flutter developer and "
+//                 "contribute to real products.",
+//                 style: TextStyle(
+//                   color: Colors.white70,
+//                   fontSize: 13,
+//                   height: 1.6,
+//                 ),
+//               ),
+//               SizedBox(height: 16),
+//               _ContactRow(
+//                 icon: Icons.email_outlined,
+//                 label: 'Email',
+//                 value: 'youremail@example.com',
+//               ),
+//               SizedBox(height: 8),
+//               _ContactRow(
+//                 icon: Icons.code,
+//                 label: 'GitHub',
+//                 value: 'github.com/your-username',
+//               ),
+//               SizedBox(height: 8),
+//               _ContactRow(
+//                 icon: Icons.work_outline,
+//                 label: 'LinkedIn',
+//                 value: 'linkedin.com/in/your-profile',
+//               ),
+//             ],
+//           ),
+//         ),
+//       ],
+//     );
+//   }
+// }
+
+// class _ContactRow extends StatelessWidget {
+//   final IconData icon;
+//   final String label;
+//   final String value;
+
+//   const _ContactRow({
+//     required this.icon,
+//     required this.label,
+//     required this.value,
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Row(
+//       children: [
+//         Icon(icon, color: Colors.white70, size: 18),
+//         const SizedBox(width: 8),
+//         Text(
+//           '$label: ',
+//           style: const TextStyle(
+//             color: Colors.white70,
+//             fontWeight: FontWeight.w500,
+//             fontSize: 13,
+//           ),
+//         ),
+//         Flexible(
+//           child: Text(
+//             value,
+//             style: const TextStyle(
+//               color: Colors.white,
+//               fontSize: 13,
+//             ),
+//           ),
+//         ),
+//       ],
+//     );
+//   }
+// }
+
+// class _Footer extends StatelessWidget {
+//   const _Footer();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return const Center(
+//       child: Text(
+//         '© 2025 · Built with Flutter by Shameem Rifai',
+//         style: TextStyle(
+//           color: Colors.white38,
+//           fontSize: 11,
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// class _SectionTitle extends StatelessWidget {
+//   final String text;
+
+//   const _SectionTitle(this.text);
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Text(
+//       text,
+//       style: const TextStyle(
+//         color: Colors.white,
+//         fontSize: 20,
+//         fontWeight: FontWeight.w700,
+//       ),
+//     );
+//   }
+// }
+
+// class _GlassCard extends StatelessWidget {
+//   final Widget child;
+//   final EdgeInsetsGeometry padding;
+
+//   const _GlassCard({
+//     required this.child,
+//     this.padding = const EdgeInsets.all(16),
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Container(
+//       decoration: BoxDecoration(
+//         color: Colors.white.withOpacity(0.04),
+//         borderRadius: BorderRadius.circular(18),
+//         border: Border.all(
+//           color: Colors.white.withOpacity(0.06),
+//         ),
+//         boxShadow: [
+//           BoxShadow(
+//             blurRadius: 24,
+//             offset: const Offset(0, 18),
+//             color: Colors.black.withOpacity(0.45),
+//           )
+//         ],
+//       ),
+//       child: Padding(
+//         padding: padding,
+//         child: child,
+//       ),
+//     );
+//   }
+// }
+
+
+
+///Portfolio2
+// import 'package:flutter/material.dart';
+
+// void main() {
+//   runApp(const PortfolioApp());
+// }
+
+// class PortfolioApp extends StatelessWidget {
+//   const PortfolioApp({super.key});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return MaterialApp(
+//       title: 'Shameem Rifai | Portfolio',
+//       debugShowCheckedModeBanner: false,
+//       theme: ThemeData(
+//         useMaterial3: true,
+//         scaffoldBackgroundColor: const Color(0xFF050816),
+//         fontFamily: 'Roboto',
+//       ),
+//       home: const PortfolioHome(),
+//     );
+//   }
+// }
+
+// class PortfolioHome extends StatefulWidget {
+//   const PortfolioHome({super.key});
+
+//   @override
+//   State<PortfolioHome> createState() => _PortfolioHomeState();
+// }
+
+// class _PortfolioHomeState extends State<PortfolioHome> {
+//   final ScrollController _controller = ScrollController();
+
+//   final _heroKey = GlobalKey();
+//   final _aboutKey = GlobalKey();
+//   final _servicesKey = GlobalKey();
+//   final _projectsKey = GlobalKey();
+//   final _contactKey = GlobalKey();
+
+//   Future<void> _scrollTo(GlobalKey key) async {
+//     final ctx = key.currentContext;
+//     if (ctx == null) return;
+//     await Scrollable.ensureVisible(
+//       ctx,
+//       duration: const Duration(milliseconds: 600),
+//       curve: Curves.easeInOutCubic,
+//       alignment: 0.1,
+//     );
+//   }
+
+//   @override
+//   void dispose() {
+//     _controller.dispose();
+//     super.dispose();
+//   }
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final isMobile = MediaQuery.sizeOf(context).width < 800;
+
+//     return Scaffold(
+//       backgroundColor: const Color(0xFF050816),
+//       appBar: AppBar(
+//         backgroundColor: Colors.transparent,
+//         elevation: 0,
+//         surfaceTintColor: Colors.transparent,
+//         titleSpacing: 24,
+//         title: Row(
+//           children: [
+//             Container(
+//               width: 32,
+//               height: 32,
+//               decoration: const BoxDecoration(
+//                 shape: BoxShape.circle,
+//                 gradient: LinearGradient(
+//                   colors: [Color(0xFF22D3EE), Color(0xFFA855F7)],
+//                 ),
+//               ),
+//               child: const Center(
+//                 child: Icon(
+//                   Icons.flutter_dash,
+//                   size: 20,
+//                   color: Colors.white,
+//                 ),
+//               ),
+//             ),
+//             const SizedBox(width: 12),
+//             const Text(
+//               'Shameem Rifai',
+//               style: TextStyle(
+//                 color: Colors.white,
+//                 fontWeight: FontWeight.w700,
+//                 letterSpacing: 0.6,
+//               ),
+//             ),
+//           ],
+//         ),
+//         actions: [
+//           if (!isMobile) ...[
+//             _NavButton(label: 'About', onTap: () => _scrollTo(_aboutKey)),
+//             _NavButton(label: 'Services', onTap: () => _scrollTo(_servicesKey)),
+//             _NavButton(label: 'Projects', onTap: () => _scrollTo(_projectsKey)),
+//             _NavButton(label: 'Contact', onTap: () => _scrollTo(_contactKey)),
+//             const SizedBox(width: 8),
+//             Padding(
+//               padding: const EdgeInsets.only(right: 24),
+//               child: _NeonButton(
+//                 label: 'Resume',
+//                 onTap: () {
+//                   // TODO: open your resume URL
+//                 },
+//               ),
+//             ),
+//           ],
+//         ],
+//       ),
+//       drawer: isMobile
+//           ? Drawer(
+//               backgroundColor: const Color(0xFF020617),
+//               child: SafeArea(
+//                 child: Padding(
+//                   padding: const EdgeInsets.symmetric(horizontal: 16),
+//                   child: Column(
+//                     crossAxisAlignment: CrossAxisAlignment.start,
+//                     children: [
+//                       const SizedBox(height: 12),
+//                       const Text(
+//                         'Navigation',
+//                         style: TextStyle(
+//                           color: Colors.white70,
+//                           fontWeight: FontWeight.w600,
+//                           fontSize: 16,
+//                         ),
+//                       ),
+//                       const SizedBox(height: 16),
+//                       _DrawerItem(
+//                         label: 'About',
+//                         onTap: () {
+//                           Navigator.pop(context);
+//                           _scrollTo(_aboutKey);
+//                         },
+//                       ),
+//                       _DrawerItem(
+//                         label: 'Services',
+//                         onTap: () {
+//                           Navigator.pop(context);
+//                           _scrollTo(_servicesKey);
+//                         },
+//                       ),
+//                       _DrawerItem(
+//                         label: 'Projects',
+//                         onTap: () {
+//                           Navigator.pop(context);
+//                           _scrollTo(_projectsKey);
+//                         },
+//                       ),
+//                       _DrawerItem(
+//                         label: 'Contact',
+//                         onTap: () {
+//                           Navigator.pop(context);
+//                           _scrollTo(_contactKey);
+//                         },
+//                       ),
+//                       const Spacer(),
+//                       _NeonButton(
+//                         label: 'Resume',
+//                         onTap: () {
+//                           // TODO: open your resume URL
+//                         },
+//                       ),
+//                       const SizedBox(height: 24),
+//                     ],
+//                   ),
+//                 ),
+//               ),
+//             )
+//           : null,
+//       body: Center(
+//         child: ConstrainedBox(
+//           constraints: const BoxConstraints(maxWidth: 1200),
+//           child: SingleChildScrollView(
+//             controller: _controller,
+//             padding: const EdgeInsets.fromLTRB(20, 12, 20, 40),
+//             child: Column(
+//               crossAxisAlignment: CrossAxisAlignment.stretch,
+//               children: [
+//                 _HeroSection(key: _heroKey),
+//                 const SizedBox(height: 80),
+//                 _SectionBlock(
+//                   key: _aboutKey,
+//                   title: 'About Me',
+//                   child: const _AboutSection(),
+//                 ),
+//                 const SizedBox(height: 80),
+//                 _SectionBlock(
+//                   key: _servicesKey,
+//                   title: 'What I Can Do',
+//                   child: const _ServicesSection(),
+//                 ),
+//                 const SizedBox(height: 80),
+//                 _SectionBlock(
+//                   key: _projectsKey,
+//                   title: 'My Projects',
+//                   child: const _ProjectsSection(),
+//                 ),
+//                 const SizedBox(height: 80),
+//                 _SectionBlock(
+//                   key: _contactKey,
+//                   title: 'Contact',
+//                   child: const _ContactSection(),
+//                 ),
+//                 const SizedBox(height: 40),
+//                 const _Footer(),
+//               ],
+//             ),
+//           ),
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// /* --------------------------- TOP NAV BUTTON --------------------------- */
+
+// class _NavButton extends StatelessWidget {
+//   final String label;
+//   final VoidCallback onTap;
+
+//   const _NavButton({
+//     required this.label,
+//     required this.onTap,
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return TextButton(
+//       onPressed: onTap,
+//       child: Text(
+//         label,
+//         style: const TextStyle(
+//           color: Colors.white70,
+//           fontSize: 14,
+//           fontWeight: FontWeight.w500,
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// class _DrawerItem extends StatelessWidget {
+//   final String label;
+//   final VoidCallback onTap;
+
+//   const _DrawerItem({required this.label, required this.onTap});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return ListTile(
+//       contentPadding: EdgeInsets.zero,
+//       title: Text(
+//         label,
+//         style: const TextStyle(
+//           color: Colors.white70,
+//           fontSize: 14,
+//         ),
+//       ),
+//       onTap: onTap,
+//     );
+//   }
+// }
+
+// /* ------------------------------ HERO --------------------------------- */
+
+// class _HeroSection extends StatelessWidget {
+//   const _HeroSection({super.key});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final width = MediaQuery.sizeOf(context).width;
+//     final isMobile = width < 900;
+
+//     return LayoutBuilder(
+//       builder: (context, constraints) {
+//         return Flex(
+//           direction: isMobile ? Axis.vertical : Axis.horizontal,
+//           mainAxisAlignment: MainAxisAlignment.spaceBetween,
+//           crossAxisAlignment:
+//               isMobile ? CrossAxisAlignment.start : CrossAxisAlignment.center,
+//           children: [
+//             Expanded(
+//               flex: isMobile ? 0 : 3,
+//               child: _GlassCard(
+//                 padding: const EdgeInsets.all(28),
+//                 child: Column(
+//                   crossAxisAlignment: CrossAxisAlignment.start,
+//                   children: [
+//                     const Text(
+//                       "Hello, I'm",
+//                       style: TextStyle(
+//                         color: Colors.white60,
+//                         fontSize: 14,
+//                       ),
+//                     ),
+//                     const SizedBox(height: 8),
+//                     const Text(
+//                       'Shameem Rifai',
+//                       style: TextStyle(
+//                         color: Colors.white,
+//                         fontSize: 32,
+//                         fontWeight: FontWeight.w800,
+//                         letterSpacing: 0.7,
+//                       ),
+//                     ),
+//                     const SizedBox(height: 6),
+//                     const Text(
+//                       'Flutter Developer • UI / UX Enthusiast',
+//                       style: TextStyle(
+//                         color: Color(0xFF38BDF8),
+//                         fontSize: 16,
+//                         fontWeight: FontWeight.w600,
+//                       ),
+//                     ),
+//                     const SizedBox(height: 18),
+//                     const Text(
+//                       "I craft smooth, responsive mobile & web experiences with Flutter, "
+//                       "blending clean code with modern UI design. I love turning ideas into "
+//                       "pixel-perfect, interactive interfaces.",
+//                       style: TextStyle(
+//                         color: Colors.white70,
+//                         fontSize: 13,
+//                         height: 1.6,
+//                       ),
+//                     ),
+//                     const SizedBox(height: 22),
+//                     Row(
+//                       children: [
+//                         _NeonButton(
+//                           label: 'Hire Me',
+//                           onTap: () {
+//                             // TODO: trigger contact or open email
+//                           },
+//                         ),
+//                         const SizedBox(width: 16),
+//                         OutlinedButton(
+//                           style: OutlinedButton.styleFrom(
+//                             side: const BorderSide(color: Colors.white24),
+//                             shape: RoundedRectangleBorder(
+//                               borderRadius: BorderRadius.circular(999),
+//                             ),
+//                             padding: const EdgeInsets.symmetric(
+//                               horizontal: 22,
+//                               vertical: 12,
+//                             ),
+//                           ),
+//                           onPressed: () {
+//                             // TODO: open resume
+//                           },
+//                           child: const Text(
+//                             'View Resume',
+//                             style: TextStyle(
+//                               color: Colors.white70,
+//                               fontSize: 13,
+//                             ),
+//                           ),
+//                         ),
+//                       ],
+//                     ),
+//                     const SizedBox(height: 24),
+//                     Row(
+//                       children: const [
+//                         _SocialIcon(icon: Icons.email_outlined),
+//                         SizedBox(width: 10),
+//                         _SocialIcon(icon: Icons.code),
+//                         SizedBox(width: 10),
+//                         _SocialIcon(icon: Icons.linked_camera_outlined),
+//                         SizedBox(width: 10),
+//                         _SocialIcon(icon: Icons.send_outlined),
+//                       ],
+//                     ),
+//                   ],
+//                 ),
+//               ),
+//             ),
+//             SizedBox(width: isMobile ? 0 : 28, height: isMobile ? 28 : 0),
+//             Expanded(
+//               flex: isMobile ? 0 : 3,
+//               child: _HeroImagePlaceholder(isMobile: isMobile),
+//             ),
+//           ],
+//         );
+//       },
+//     );
+//   }
+// }
+
+// class _SocialIcon extends StatelessWidget {
+//   final IconData icon;
+
+//   const _SocialIcon({required this.icon});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Container(
+//       width: 34,
+//       height: 34,
+//       decoration: BoxDecoration(
+//         shape: BoxShape.circle,
+//         border: Border.all(color: Colors.white24),
+//         color: Colors.white.withOpacity(0.02),
+//       ),
+//       child: Icon(
+//         icon,
+//         size: 18,
+//         color: Colors.white70,
+//       ),
+//     );
+//   }
+// }
+
+// class _HeroImagePlaceholder extends StatelessWidget {
+//   final bool isMobile;
+
+//   const _HeroImagePlaceholder({required this.isMobile});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Align(
+//       alignment: isMobile ? Alignment.center : Alignment.centerRight,
+//       child: Container(
+//         margin: EdgeInsets.only(top: isMobile ? 0 : 24),
+//         height: isMobile ? 220 : 280,
+//         decoration: BoxDecoration(
+//           borderRadius: BorderRadius.circular(26),
+//           gradient: const LinearGradient(
+//             begin: Alignment.bottomLeft,
+//             end: Alignment.topRight,
+//             colors: [
+//               Color(0xFF1E293B),
+//               Color(0xFF0EA5E9),
+//               Color(0xFFA855F7),
+//             ],
+//           ),
+//           boxShadow: [
+//             BoxShadow(
+//               color: const Color(0xFF0EA5E9).withOpacity(0.5),
+//               blurRadius: 40,
+//               spreadRadius: 0,
+//               offset: const Offset(0, 18),
+//             ),
+//           ],
+//         ),
+//         child: Stack(
+//           children: [
+//             Positioned.fill(
+//               child: Opacity(
+//                 opacity: 0.23,
+//                 child: Container(
+//                   decoration: const BoxDecoration(
+//                     gradient: RadialGradient(
+//                       radius: 1.2,
+//                       colors: [
+//                         Color(0xFF38BDF8),
+//                         Colors.transparent,
+//                       ],
+//                     ),
+//                   ),
+//                 ),
+//               ),
+//             ),
+//             Align(
+//               alignment: Alignment.bottomRight,
+//               child: Padding(
+//                 padding: const EdgeInsets.all(18),
+//                 child: Container(
+//                   width: isMobile ? 110 : 130,
+//                   height: isMobile ? 160 : 180,
+//                   decoration: BoxDecoration(
+//                     borderRadius: BorderRadius.circular(22),
+//                     color: Colors.white.withOpacity(0.06),
+//                     border: Border.all(
+//                       color: Colors.white.withOpacity(0.24),
+//                     ),
+//                   ),
+//                   child: const Center(
+//                     child: Icon(
+//                       Icons.person_outline,
+//                       color: Colors.white,
+//                       size: 60,
+//                     ),
+//                   ),
+//                 ),
+//               ),
+//             ),
+//             Positioned(
+//               left: 22,
+//               top: 22,
+//               child: _GlassCard(
+//                 padding:
+//                     const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+//                 child: Row(
+//                   mainAxisSize: MainAxisSize.min,
+//                   children: const [
+//                     Icon(
+//                       Icons.bolt,
+//                       color: Color(0xFF22C55E),
+//                       size: 18,
+//                     ),
+//                     SizedBox(width: 8),
+//                     Text(
+//                       'Focused on clean UI',
+//                       style: TextStyle(
+//                         color: Colors.white,
+//                         fontSize: 11,
+//                       ),
+//                     ),
+//                   ],
+//                 ),
+//               ),
+//             ),
+//           ],
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// /* --------------------------- SECTION BLOCK ---------------------------- */
+
+// class _SectionBlock extends StatelessWidget {
+//   final String title;
+//   final Widget child;
+
+//   const _SectionBlock({
+//     super.key,
+//     required this.title,
+//     required this.child,
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Column(
+//       children: [
+//         _SectionHeader(title: title),
+//         const SizedBox(height: 28),
+//         child,
+//       ],
+//     );
+//   }
+// }
+
+// class _SectionHeader extends StatelessWidget {
+//   final String title;
+
+//   const _SectionHeader({required this.title});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final text = '“$title”';
+
+//     return Row(
+//       children: [
+//         const Expanded(child: _GlowDivider()),
+//         Padding(
+//           padding: const EdgeInsets.symmetric(horizontal: 16),
+//           child: Text(
+//             text,
+//             style: const TextStyle(
+//               color: Colors.white,
+//               fontSize: 20,
+//               letterSpacing: 0.6,
+//               fontWeight: FontWeight.w700,
+//             ),
+//           ),
+//         ),
+//         const Expanded(child: _GlowDivider()),
+//       ],
+//     );
+//   }
+// }
+
+// class _GlowDivider extends StatelessWidget {
+//   const _GlowDivider();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Container(
+//       height: 2,
+//       decoration: const BoxDecoration(
+//         gradient: LinearGradient(
+//           colors: [
+//             Colors.transparent,
+//             Color(0xFF38BDF8),
+//             Colors.transparent,
+//           ],
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// /* ------------------------------- ABOUT ------------------------------- */
+
+// class _AboutSection extends StatelessWidget {
+//   const _AboutSection();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return _GlassCard(
+//       padding: const EdgeInsets.all(24),
+//       child: Column(
+//         crossAxisAlignment: CrossAxisAlignment.start,
+//         children: const [
+//           Text(
+//             "I'm a Flutter developer and UI/UX enthusiast who enjoys turning ideas "
+//             "into clean, interactive interfaces. I focus on building responsive "
+//             "layouts, smooth animations and experiences that feel natural to users.\n\n"
+//             "Recently, I’ve been practicing with real-world style apps like bus "
+//             "tracking, e-commerce layouts and various concept dashboards. My goal "
+//             "is to keep sharpening both my Flutter skills and my eye for design.\n\n"
+//             "Personality-wise, I love collaborating with teams, staying honest and "
+//             "transparent, and constantly learning new things. I care about details "
+//             "and you can feel that when you use my work.",
+//             style: TextStyle(
+//               color: Colors.white70,
+//               fontSize: 13,
+//               height: 1.7,
+//             ),
+//           ),
+//         ],
+//       ),
+//     );
+//   }
+// }
+
+// /* ------------------------------ SERVICES ------------------------------ */
+
+// class _ServicesSection extends StatelessWidget {
+//   const _ServicesSection();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final isMobile = MediaQuery.sizeOf(context).width < 900;
+
+//     final services = [
+//       _Service(
+//         title: 'High-Performance Engineering',
+//         description:
+//             'Building smooth, responsive Flutter apps with efficient layouts '
+//             'and attention to performance.',
+//         icon: Icons.speed,
+//       ),
+//       _Service(
+//         title: 'UI Design Excellence',
+//         description:
+//             'Designing clean, modern, user-friendly interfaces with a focus on '
+//             'visual hierarchy and usability.',
+//         icon: Icons.design_services,
+//       ),
+//       _Service(
+//         title: 'Real-Time Solutions',
+//         description:
+//             'Concepts with live data, maps and dynamic experiences for more '
+//             'interactive products.',
+//         icon: Icons.access_time_filled,
+//       ),
+//       _Service(
+//         title: 'Product Thinking (Trainee)',
+//         description:
+//             'Understanding user needs, mapping flows and helping shape better '
+//             'product experiences.',
+//         icon: Icons.auto_graph,
+//       ),
+//     ];
+
+//     return Wrap(
+//       spacing: 20,
+//       runSpacing: 20,
+//       children: [
+//         for (final s in services)
+//           SizedBox(
+//             width: isMobile ? double.infinity : 260,
+//             child: _ServiceCard(service: s),
+//           ),
+//       ],
+//     );
+//   }
+// }
+
+// class _Service {
+//   final String title;
+//   final String description;
+//   final IconData icon;
+
+//   _Service({required this.title, required this.description, required this.icon});
+// }
+
+// class _ServiceCard extends StatelessWidget {
+//   final _Service service;
+
+//   const _ServiceCard({required this.service});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return _GlassCard(
+//       padding: const EdgeInsets.all(20),
+//       child: Column(
+//         crossAxisAlignment: CrossAxisAlignment.start,
+//         children: [
+//           Icon(
+//             service.icon,
+//             color: const Color(0xFF38BDF8),
+//             size: 30,
+//           ),
+//           const SizedBox(height: 14),
+//           Text(
+//             service.title,
+//             style: const TextStyle(
+//               color: Colors.white,
+//               fontWeight: FontWeight.w700,
+//               fontSize: 15,
+//             ),
+//           ),
+//           const SizedBox(height: 10),
+//           Text(
+//             service.description,
+//             style: const TextStyle(
+//               color: Colors.white70,
+//               fontSize: 12,
+//               height: 1.6,
+//             ),
+//           ),
+//         ],
+//       ),
+//     );
+//   }
+// }
+
+// /* ------------------------------ PROJECTS ------------------------------ */
+
+// class Project {
+//   final String title;
+//   final String summary;
+//   final List<String> tags;
+//   final String description;
+
+//   Project({
+//     required this.title,
+//     required this.summary,
+//     required this.tags,
+//     required this.description,
+//   });
+// }
+
+// class _ProjectsSection extends StatefulWidget {
+//   const _ProjectsSection();
+
+//   @override
+//   State<_ProjectsSection> createState() => _ProjectsSectionState();
+// }
+
+// class _ProjectsSectionState extends State<_ProjectsSection> {
+//   int _selectedIndex = 0;
+
+//   late final List<Project> _projects = [
+//     Project(
+//       title: 'Government Bus Tracking UI (Concept)',
+//       summary: 'Real-time style interface for tracking buses and routes.',
+//       tags: ['Flutter', 'UI', 'Maps concept', 'Responsive'],
+//       description:
+//           'A concept interface where users can see government buses, routes, '
+//           'and statuses. Focused on clear bus cards, route info and a clean '
+//           'map-driven layout.',
+//     ),
+//     Project(
+//       title: 'E-Commerce App Layout',
+//       summary: 'Modern product listing and detail flow.',
+//       tags: ['Flutter', 'State', 'Product UI'],
+//       description:
+//           'A minimal store experience with product cards, category filters and '
+//           'a basic checkout flow. Emphasis on clean spacing and readability.',
+//     ),
+//     Project(
+//       title: 'Productivity / Notes Concept',
+//       summary: 'Daily productivity companion UI.',
+//       tags: ['Flutter', 'Animations', 'Dashboard'],
+//       description:
+//           'A calm, focused notes & tasks concept with categories, reminders and '
+//           'simple micro-interactions designed to reduce friction.',
+//     ),
+//   ];
+
+//   @override
+//   Widget build(BuildContext context) {
+//     final isMobile = MediaQuery.sizeOf(context).width < 950;
+//     final selected = _projects[_selectedIndex];
+
+//     return LayoutBuilder(
+//       builder: (context, constraints) {
+//         if (isMobile) {
+//           return Column(
+//             crossAxisAlignment: CrossAxisAlignment.start,
+//             children: [
+//               _ProjectBullets(
+//                 projects: _projects,
+//                 selectedIndex: _selectedIndex,
+//                 onSelect: (i) => setState(() => _selectedIndex = i),
+//               ),
+//               const SizedBox(height: 20),
+//               _ProjectDetailCard(project: selected),
+//               const SizedBox(height: 20),
+//               const _ProjectScreenshotPlaceholder(),
+//             ],
+//           );
+//         }
+
+//         return Row(
+//           crossAxisAlignment: CrossAxisAlignment.start,
+//           children: [
+//             SizedBox(
+//               width: 120,
+//               child: _ProjectBullets(
+//                 projects: _projects,
+//                 selectedIndex: _selectedIndex,
+//                 onSelect: (i) => setState(() => _selectedIndex = i),
+//               ),
+//             ),
+//             const SizedBox(width: 24),
+//             Expanded(
+//               flex: 3,
+//               child: _ProjectDetailCard(project: selected),
+//             ),
+//             const SizedBox(width: 24),
+//             const Expanded(
+//               flex: 3,
+//               child: _ProjectScreenshotPlaceholder(),
+//             ),
+//           ],
+//         );
+//       },
+//     );
+//   }
+// }
+
+// class _ProjectBullets extends StatelessWidget {
+//   final List<Project> projects;
+//   final int selectedIndex;
+//   final ValueChanged<int> onSelect;
+
+//   const _ProjectBullets({
+//     required this.projects,
+//     required this.selectedIndex,
+//     required this.onSelect,
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Column(
+//       children: List.generate(projects.length, (index) {
+//         final isActive = index == selectedIndex;
+//         return GestureDetector(
+//           onTap: () => onSelect(index),
+//           child: Container(
+//             margin: const EdgeInsets.symmetric(vertical: 6),
+//             child: Row(
+//               children: [
+//                 Container(
+//                   width: 26,
+//                   height: 26,
+//                   decoration: BoxDecoration(
+//                     shape: BoxShape.circle,
+//                     gradient: isActive
+//                         ? const LinearGradient(
+//                             colors: [Color(0xFF38BDF8), Color(0xFFA855F7)],
+//                           )
+//                         : null,
+//                     border: Border.all(
+//                       color: isActive
+//                           ? Colors.transparent
+//                           : Colors.white.withOpacity(0.3),
+//                     ),
+//                   ),
+//                   child: Center(
+//                     child: Text(
+//                       '${index + 1}',
+//                       style: TextStyle(
+//                         color: isActive ? Colors.white : Colors.white70,
+//                         fontSize: 13,
+//                         fontWeight: FontWeight.w600,
+//                       ),
+//                     ),
+//                   ),
+//                 ),
+//                 const SizedBox(width: 10),
+//                 Expanded(
+//                   child: Text(
+//                     projects[index].title,
+//                     maxLines: 1,
+//                     overflow: TextOverflow.ellipsis,
+//                     style: TextStyle(
+//                       color:
+//                           isActive ? Colors.white : Colors.white.withOpacity(0.7),
+//                       fontSize: 12,
+//                     ),
+//                   ),
+//                 ),
+//               ],
+//             ),
+//           ),
+//         );
+//       }),
+//     );
+//   }
+// }
+
+// class _ProjectDetailCard extends StatelessWidget {
+//   final Project project;
+
+//   const _ProjectDetailCard({required this.project});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return _GlassCard(
+//       padding: const EdgeInsets.all(22),
+//       child: Column(
+//         crossAxisAlignment: CrossAxisAlignment.start,
+//         children: [
+//           Text(
+//             project.title,
+//             style: const TextStyle(
+//               color: Colors.white,
+//               fontSize: 18,
+//               fontWeight: FontWeight.w700,
+//             ),
+//           ),
+//           const SizedBox(height: 6),
+//           Text(
+//             project.summary,
+//             style: const TextStyle(
+//               color: Colors.white60,
+//               fontSize: 13,
+//             ),
+//           ),
+//           const SizedBox(height: 14),
+//           Wrap(
+//             spacing: 8,
+//             runSpacing: 8,
+//             children: [
+//               for (final t in project.tags)
+//                 Chip(
+//                   label: Text(
+//                     t,
+//                     style: const TextStyle(
+//                       color: Colors.white,
+//                       fontSize: 11,
+//                     ),
+//                   ),
+//                   backgroundColor: Colors.white10,
+//                   side: BorderSide.none,
+//                   padding:
+//                       const EdgeInsets.symmetric(horizontal: 8, vertical: 0),
+//                 ),
+//             ],
+//           ),
+//           const SizedBox(height: 16),
+//           Text(
+//             project.description,
+//             style: const TextStyle(
+//               color: Colors.white70,
+//               fontSize: 13,
+//               height: 1.6,
+//             ),
+//           ),
+//         ],
+//       ),
+//     );
+//   }
+// }
+
+// class _ProjectScreenshotPlaceholder extends StatelessWidget {
+//   const _ProjectScreenshotPlaceholder();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Container(
+//       height: 230,
+//       decoration: BoxDecoration(
+//         borderRadius: BorderRadius.circular(26),
+//         gradient: const RadialGradient(
+//           radius: 1,
+//           colors: [
+//             Color(0xFF4F46E5),
+//             Color(0xFF020617),
+//           ],
+//         ),
+//         boxShadow: [
+//           BoxShadow(
+//             color: const Color(0xFF6366F1).withOpacity(0.55),
+//             blurRadius: 40,
+//             offset: const Offset(0, 22),
+//           ),
+//         ],
+//       ),
+//       child: Center(
+//         child: Row(
+//           mainAxisSize: MainAxisSize.min,
+//           children: [
+//             _DeviceFrame(
+//               width: 90,
+//               height: 170,
+//               borderRadius: 24,
+//             ),
+//             const SizedBox(width: 24),
+//             _DeviceFrame(
+//               width: 180,
+//               height: 130,
+//               borderRadius: 20,
+//             ),
+//           ],
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// class _DeviceFrame extends StatelessWidget {
+//   final double width;
+//   final double height;
+//   final double borderRadius;
+
+//   const _DeviceFrame({
+//     required this.width,
+//     required this.height,
+//     required this.borderRadius,
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Container(
+//       width: width,
+//       height: height,
+//       decoration: BoxDecoration(
+//         borderRadius: BorderRadius.circular(borderRadius),
+//         color: Colors.white.withOpacity(0.06),
+//         border: Border.all(color: Colors.white24, width: 1.1),
+//       ),
+//       child: const Center(
+//         child: Icon(
+//           Icons.apps,
+//           color: Colors.white,
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// /* ------------------------------ CONTACT ------------------------------- */
+
+// class _ContactSection extends StatelessWidget {
+//   const _ContactSection();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return _GlassCard(
+//       padding: const EdgeInsets.all(24),
+//       child: Column(
+//         crossAxisAlignment: CrossAxisAlignment.start,
+//         children: const [
+//           Text(
+//             "Let’s work together ✉️",
+//             style: TextStyle(
+//               color: Colors.white,
+//               fontSize: 16,
+//               fontWeight: FontWeight.w700,
+//             ),
+//           ),
+//           SizedBox(height: 8),
+//           Text(
+//             "I’m open to internship opportunities, freelance work and collaborations "
+//             "where I can grow as a Flutter developer and ship real products.",
+//             style: TextStyle(
+//               color: Colors.white70,
+//               fontSize: 13,
+//               height: 1.6,
+//             ),
+//           ),
+//           SizedBox(height: 18),
+//           _ContactRow(
+//             icon: Icons.email_outlined,
+//             label: 'Email',
+//             value: 'youremail@example.com',
+//           ),
+//           SizedBox(height: 10),
+//           _ContactRow(
+//             icon: Icons.code,
+//             label: 'GitHub',
+//             value: 'github.com/your-username',
+//           ),
+//           SizedBox(height: 10),
+//           _ContactRow(
+//             icon: Icons.work_outline,
+//             label: 'LinkedIn',
+//             value: 'linkedin.com/in/your-profile',
+//           ),
+//         ],
+//       ),
+//     );
+//   }
+// }
+
+// class _ContactRow extends StatelessWidget {
+//   final IconData icon;
+//   final String label;
+//   final String value;
+
+//   const _ContactRow({
+//     required this.icon,
+//     required this.label,
+//     required this.value,
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Row(
+//       children: [
+//         Icon(icon, size: 18, color: Colors.white70),
+//         const SizedBox(width: 10),
+//         Text(
+//           '$label: ',
+//           style: const TextStyle(
+//             color: Colors.white70,
+//             fontWeight: FontWeight.w600,
+//             fontSize: 13,
+//           ),
+//         ),
+//         Expanded(
+//           child: Text(
+//             value,
+//             style: const TextStyle(
+//               color: Colors.white,
+//               fontSize: 13,
+//             ),
+//           ),
+//         ),
+//       ],
+//     );
+//   }
+// }
+
+// /* ------------------------------- FOOTER ------------------------------- */
+
+// class _Footer extends StatelessWidget {
+//   const _Footer();
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return const Padding(
+//       padding: EdgeInsets.only(top: 16),
+//       child: Center(
+//         child: Text(
+//           '© 2025 · Built with Flutter by Shameem Rifai',
+//           style: TextStyle(
+//             color: Colors.white38,
+//             fontSize: 11,
+//           ),
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+// /* ----------------------------- SHARED UI ------------------------------ */
+
+// class _GlassCard extends StatelessWidget {
+//   final Widget child;
+//   final EdgeInsetsGeometry padding;
+
+//   const _GlassCard({
+//     required this.child,
+//     this.padding = const EdgeInsets.all(16),
+//   });
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return Container(
+//       decoration: BoxDecoration(
+//         color: Colors.white.withOpacity(0.03),
+//         borderRadius: BorderRadius.circular(22),
+//         border: Border.all(color: Colors.white.withOpacity(0.08)),
+//         boxShadow: [
+//           BoxShadow(
+//             color: Colors.black.withOpacity(0.55),
+//             blurRadius: 40,
+//             offset: const Offset(0, 25),
+//           ),
+//         ],
+//       ),
+//       child: Padding(
+//         padding: padding,
+//         child: child,
+//       ),
+//     );
+//   }
+// }
+
+// class _NeonButton extends StatelessWidget {
+//   final String label;
+//   final VoidCallback onTap;
+
+//   const _NeonButton({required this.label, required this.onTap});
+
+//   @override
+//   Widget build(BuildContext context) {
+//     return DecoratedBox(
+//       decoration: BoxDecoration(
+//         gradient: const LinearGradient(
+//           colors: [Color(0xFF38BDF8), Color(0xFFA855F7)],
+//         ),
+//         borderRadius: BorderRadius.circular(999),
+//         boxShadow: [
+//           BoxShadow(
+//             color: const Color(0xFF38BDF8).withOpacity(0.6),
+//             blurRadius: 24,
+//             offset: const Offset(0, 10),
+//           ),
+//         ],
+//       ),
+//       child: Material(
+//         type: MaterialType.transparency,
+//         child: InkWell(
+//           borderRadius: BorderRadius.circular(999),
+//           onTap: onTap,
+//           child: Padding(
+//             padding: const EdgeInsets.symmetric(horizontal: 26, vertical: 12),
+//             child: Text(
+//               label,
+//               style: const TextStyle(
+//                 color: Colors.white,
+//                 fontSize: 13,
+//                 fontWeight: FontWeight.w600,
+//               ),
+//             ),
+//           ),
+//         ),
+//       ),
+//     );
+//   }
+// }
+
+
+
