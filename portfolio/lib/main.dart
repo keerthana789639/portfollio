@@ -9,7 +9,8 @@ import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 // Use uploaded resume path (developer-guided)
-const String resumeUrl = 'https://drive.google.com/file/d/1zAeHzPkHVNdYyiada8tCQoSm4WEsWF06/view?usp=drivesdk';
+const String resumeUrl =
+    'https://drive.google.com/file/d/1zAeHzPkHVNdYyiada8tCQoSm4WEsWF06/view?usp=drivesdk';
 
 void main() {
   runApp(const PortfolioApp());
@@ -110,7 +111,9 @@ class _PortfolioHomeState extends State<PortfolioHome> {
   }
 
   // Open resume
-  void _openResume() => _openUrl('https://drive.google.com/file/d/1zAeHzPkHVNdYyiada8tCQoSm4WEsWF06/view?usp=drivesdk');
+  void _openResume() => _openUrl(
+    'https://drive.google.com/file/d/1zAeHzPkHVNdYyiada8tCQoSm4WEsWF06/view?usp=drivesdk',
+  );
 
   // Send email
   // void _sendEmail() {
@@ -121,22 +124,19 @@ class _PortfolioHomeState extends State<PortfolioHome> {
   //   );
   //   _openUrl(uri.toString());
   // }
-void _sendEmail() async {
-  final emailUri = Uri(
-    scheme: 'mailto',
-    path: 'keerthana90802@gmail.com',
-    queryParameters: {
-      'subject': 'Opportunity / Collaboration',
-    },
-  );
+  void _sendEmail() async {
+    final emailUri = Uri(
+      scheme: 'mailto',
+      path: 'keerthana90802@gmail.com',
+      queryParameters: {'subject': 'Opportunity / Collaboration'},
+    );
 
-  if (await canLaunchUrl(emailUri)) {
-    await launchUrl(emailUri);
-  } else {
-    debugPrint("Could not open email app");
+    if (await canLaunchUrl(emailUri)) {
+      await launchUrl(emailUri);
+    } else {
+      debugPrint("Could not open email app");
+    }
   }
-}
-
 
   // Copy email to clipboard
   Future<void> _copyEmail() async {
@@ -149,8 +149,8 @@ void _sendEmail() async {
   // GitHub & LinkedIn placeholders
   void _openGitHub() => _openUrl("https://github.com/keerthana789639");
   // void _openLinkedIn() => _openUrl("www.linkedin.com/in/keerthana-s-33a7ab212");
-  void _openLinkedIn() => _openUrl("https://www.linkedin.com/in/keerthana-s-33a7ab212/");
-
+  void _openLinkedIn() =>
+      _openUrl("https://www.linkedin.com/in/keerthana-s-33a7ab212/");
 
   // Project modal
   void _showProjectDetail(Project p) {
@@ -247,15 +247,21 @@ void _sendEmail() async {
                         height: 40,
                         decoration: const BoxDecoration(
                           shape: BoxShape.circle,
-                          gradient: LinearGradient(
-                            colors: [Color(0xFF22D3EE), Color(0xFFA855F7)],
+                          // gradient: LinearGradient(
+                          //   colors: [Color(0xFF22D3EE), Color(0xFFA855F7)],
+                          // ),
+                          image: DecorationImage(
+                            image: NetworkImage(
+                              "https://media.licdn.com/dms/image/v2/D5635AQHZK9Nj7oSc5A/profile-framedphoto-shrink_400_400/B56ZoFUU78HIAc-/0/1761025806287?e=1765191600&v=beta&t=pkU046EH2zIIt8lQQVePQGNK6SMzLL8Npp1-qkfpl40",
+                            ),
                           ),
                         ),
-                        child: const Icon(
-                          Icons.flutter_dash,
-                          color: Colors.white,
-                          size: 22,
-                        ),
+
+                        // child: const Icon(
+                        //   Icons.flutter_dash,
+                        //   color: Colors.white,
+                        //   size: 22,
+                        // ),
                       ),
                       const SizedBox(width: 12),
 
@@ -1112,7 +1118,3 @@ class Project {
     required this.technologies,
   });
 }
-
-
-
-
